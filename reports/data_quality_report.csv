@@ -1,0 +1,37 @@
+check_name,issue_count,status,run_date
+Null customer IDs,0,PASS,2026-12-19 10:37:57
+Duplicate customer ID groups,0,PASS,2026-12-19 10:37:57
+Invalid emails,0,PASS,2026-12-19 10:37:57
+Invalid customer names,0,PASS,2026-12-19 10:37:57
+Invalid cities,0,PASS,2026-12-19 10:37:57
+Null order IDs,0,PASS,2026-12-19 10:37:57
+Duplicate order ID groups,0,PASS,2026-12-19 10:37:57
+Invalid order amounts,0,PASS,2026-12-19 10:37:57
+High-value orders (anomaly),0,PASS,2026-12-19 10:37:57
+Null order customer IDs,0,PASS,2026-12-19 10:37:57
+Unmatched customer IDs,0,PASS,2026-12-19 10:37:57
+Invalid order statuses,0,PASS,2026-12-19 10:37:57
+Invalid order dates,0,PASS,2026-12-19 10:37:57
+Null product IDs,0,PASS,2026-12-19 10:37:57
+Duplicate product ID groups,0,PASS,2026-12-19 10:37:57
+Invalid product names,0,PASS,2026-12-19 10:37:57
+Invalid product categories,0,PASS,2026-12-19 10:37:57
+Invalid product prices,0,PASS,2026-12-19 10:37:57
+Invalid stock quantities,0,PASS,2026-12-19 10:37:57
+Null order item IDs,0,PASS,2026-12-19 10:37:57
+Duplicate order item ID groups,0,PASS,2026-12-19 10:37:57
+Null order IDs in order items,0,PASS,2026-12-19 10:37:57
+Null product IDs in order items,0,PASS,2026-12-19 10:37:57
+Invalid quantities,0,PASS,2026-12-19 10:37:57
+Invalid unit prices,0,PASS,2026-12-19 10:37:57
+Invalid item totals,0,PASS,2026-12-19 10:37:57
+Unmatched order IDs in order items,0,PASS,2026-12-19 10:37:57
+Unmatched product IDs in order items,0,PASS,2026-12-19 10:37:57
+Incorrect item total calculations,0,PASS,2026-12-19 10:37:57
+Null payment IDs,0,PASS,2026-12-19 10:37:57
+Duplicate payment ID groups,0,PASS,2026-12-19 10:37:57
+Null order IDs in payments,0,PASS,2026-12-19 10:37:57
+Invalid payment amounts,0,PASS,2026-12-19 10:37:57
+Invalid payment methods,0,PASS,2026-12-19 10:37:57
+Invalid payment statuses,0,PASS,2026-12-19 10:37:57
+Unmatched order IDs in payments,0,PASS,2026-12-19 10:37:57
